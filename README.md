@@ -293,10 +293,10 @@ Type 3 Inclusive Multicast Ethernet Tag Routes
 
 In this lab you should see the following EVPN route types:
 
-- Type-1 - Advertises the EVPN multihoming LAG details across the network
-- Type-2 - Shares the mac-addresses of clients with the network
-- Type-3 - Announces membership within a bridge domain to the network to signal other devices to flood BUM traffic as needed
-- Type-4 - Negotiation between devices which are members of the same EVPN Multihoming segments together to signal membership and elect a designated forwarder
+- Type 1: Advertises multihoming LAG details.
+- Type 2: Shares client MAC addresses across the network.
+- Type 3: Announces bridge domain membership to route BUM traffic.
+- Type 4: Elects a designated forwarder for a multihoming segment.
 
 ### Validate LAG
 
